@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#10131c" />
+  <title>Neon Riddim: Downtown Rumble</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cabinet">
+    <header class="topline"><span class="brand-mark">NR</span><span>NEON RIDDIM</span><span class="edition">DOWNTOWN RUMBLE · 198X</span></header>
+    <section class="game-shell" aria-label="Neon Riddim beat-em-up game">
+      <canvas id="game" width="480" height="270" aria-label="Game screen"></canvas>
+      <div class="scanlines" aria-hidden="true"></div>
+      <section id="title-screen" class="overlay title-screen">
+        <div class="title-kicker">A ONE-PLAYER STREET BRAWL</div>
+        <h1>NEON <em>RIDDIM</em></h1>
+        <p class="subtitle">DOWNTOWN RUMBLE</p>
+        <div class="hero-card"><div class="mini-hero" aria-hidden="true">✦</div><div><b>JAH-SON</b><span>ONE LOVE. ZERO PATIENCE.</span></div></div>
+        <p class="story">The block's gone wild. Clear the streets, grab dropped joints to refill your smoke meter, and make it to the sound clash.</p>
+        <button id="start-button" class="primary-button">▶ &nbsp; START THE RUMBLE</button>
+        <p class="title-help">MOVE <b>WASD / ARROWS</b> &nbsp; · &nbsp; SWING <b>J / Z</b> &nbsp; · &nbsp; RESET <b>R</b></p>
+      </section>
+      <section id="end-screen" class="overlay end-screen hidden">
+        <div id="end-kicker" class="title-kicker">BLOCK CLEARED</div>
+        <h2 id="end-title">NICE WORK!</h2>
+        <p id="end-copy">The street is yours again.</p>
+        <div class="final-score">SCORE <b id="final-score">000000</b></div>
+        <button id="again-button" class="primary-button">↻ &nbsp; RUN IT BACK</button>
+      </section>
+      <div class="hud">
+        <div class="hud-left">
+          <div class="player-chip"><span class="portrait">JS</span><div class="player-meta"><b>JAH-SON</b><small>THE RIDDIM RUNNER</small></div></div>
+          <div class="meter-block health-block"><span class="meter-label">VITALITY</span><div class="meter"><i id="health-fill" class="health-fill"></i></div></div>
+          <div class="meter-block haze-block"><span class="meter-label">GANJA SMOKE <small>✦</small></span><div class="meter"><i id="haze-fill" class="haze-fill"></i></div></div>
+        </div>
+        <div class="hud-right"><div class="stage-label">STAGE <b id="stage-value">01</b></div><div class="score-label">SCORE <b id="score-value">000000</b></div><div class="stash">✦ <b id="stash-value">0</b><small>STASH</small></div></div>
+      </div>
+      <div id="toast" class="toast"></div>
+      <div class="mobile-controls" aria-label="Touch controls">
+        <div class="dpad"><button data-control="up" aria-label="Move up">▲</button><div><button data-control="left" aria-label="Move left">◀</button><button data-control="down" aria-label="Move down">▼</button><button data-control="right" aria-label="Move right">▶</button></div></div>
+        <div class="action-pad"><button data-control="attack" class="attack-control" aria-label="Attack">FIST</button><button data-control="smoke" class="smoke-control" aria-label="Smoke a joint">SMOKE</button></div>
+      </div>
+    </section>
+    <footer><span>✦ &nbsp; KEEP THE RHYTHM. OWN THE NIGHT.</span><span class="footer-controls">A PIXEL-ART BEAT-'EM-UP</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
